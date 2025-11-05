@@ -1,0 +1,118 @@
+.app {
+  text-align: center;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  background: #f0f4f8;
+  min-height: 100vh;
+}
+
+/* Form card */
+.header-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 30px;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Form layout */
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.form input,
+.form select {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 150px;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #357abd;
+}
+
+.clear-btn {
+  background-color: #d9534f;
+}
+
+.clear-btn:hover {
+  background-color: #b52a25;
+}
+
+/* Grid layout for cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+
+/* Each card */
+.weather-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.temp {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.time {
+  color: #888;
+  font-size: 0.9em;
+}
+
+.remove {
+  margin-top: 10px;
+  background-color: #f44336;
+}
+
+.remove:hover {
+  background-color: #c62828;
+}
+
+/* Empty state */
+.empty-state {
+  color: #555;
+  font-style: italic;
+  padding: 40px;
+}
